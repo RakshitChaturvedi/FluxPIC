@@ -1,0 +1,24 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+
+# NVIDIA Warp kernel cache & Nsight profiler outputs
+.warp_cache/
+*.nsys-rep
+*.qdrep
+*.ncu-rep
+*.sqlite
+
+# Simulation checkpoints & large experiment artifacts
+*.zarr/
+*.h5
+*.hdf5
+*.npz
+experiments/**/output/
