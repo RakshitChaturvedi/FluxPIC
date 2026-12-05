@@ -160,7 +160,7 @@ class Simulation:
     def vram_bytes(self) -> int:
         # total persistent vram allocated for particles, grid, and poisson solver
         return (
-            self.particles.vram_bytes() + self.grid.vram_bytes + self.poisson.vram_bytes()
+            self.particles.vram_bytes() + self.grid.vram_bytes() + self.poisson.vram_bytes()
         )
 
     def particle_snapshot(self) -> tuple[np.ndarray, ...]:
