@@ -1,0 +1,177 @@
+{
+  "dim": 2,
+  "grid_label": "512x512",
+  "precision": "mixed",
+  "k_sub_values": [
+    1,
+    5,
+    10,
+    50
+  ],
+  "results": [
+    {
+      "n_particles": 10000,
+      "warmup_steps": 100,
+      "bench_steps": 1000,
+      "persistent_vram_mb": 18.022656,
+      "eager": {
+        "median_ms_per_step": 0.535998961997393,
+        "min_ms_per_step": 0.5350183869959437,
+        "billion_particle_updates_per_s": 0.01865675254805556
+      },
+      "graph": {
+        "1": {
+          "median_ms_per_step": 0.5295137460052501,
+          "min_ms_per_step": 0.5294163110011141,
+          "billion_particle_updates_per_s": 0.018885250997621596,
+          "capture_ms": 0.2662679980858229,
+          "speedup_vs_eager": 1.0122474931785408
+        },
+        "5": {
+          "median_ms_per_step": 0.5291397440014407,
+          "min_ms_per_step": 0.5289567869986058,
+          "billion_particle_updates_per_s": 0.018898599308338426,
+          "capture_ms": 1.108402997488156,
+          "speedup_vs_eager": 1.0129629612474047
+        },
+        "10": {
+          "median_ms_per_step": 0.5309096119963215,
+          "min_ms_per_step": 0.5296742770005949,
+          "billion_particle_updates_per_s": 0.018835597951218273,
+          "capture_ms": 1.0072570003103465,
+          "speedup_vs_eager": 1.0095860950453217
+        },
+        "50": {
+          "median_ms_per_step": 0.5309680729988031,
+          "min_ms_per_step": 0.5299651899986202,
+          "billion_particle_updates_per_s": 0.018833524101594223,
+          "capture_ms": 3.803455001616385,
+          "speedup_vs_eager": 1.009474936920739
+        }
+      }
+    },
+    {
+      "n_particles": 100000,
+      "warmup_steps": 100,
+      "bench_steps": 500,
+      "persistent_vram_mb": 19.462656,
+      "eager": {
+        "median_ms_per_step": 0.5890965720027452,
+        "min_ms_per_step": 0.5874581099924399,
+        "billion_particle_updates_per_s": 0.16975145460451596
+      },
+      "graph": {
+        "1": {
+          "median_ms_per_step": 0.5808822179969866,
+          "min_ms_per_step": 0.5808402719994774,
+          "billion_particle_updates_per_s": 0.17215193872661938,
+          "capture_ms": 0.23980799596756697,
+          "speedup_vs_eager": 1.0141411696747813
+        },
+        "5": {
+          "median_ms_per_step": 0.5803614440083038,
+          "min_ms_per_step": 0.5803244580019964,
+          "billion_particle_updates_per_s": 0.1723064153079218,
+          "capture_ms": 0.686634004523512,
+          "speedup_vs_eager": 1.0150511859197808
+        },
+        "10": {
+          "median_ms_per_step": 0.5819776319985976,
+          "min_ms_per_step": 0.5803070819965797,
+          "billion_particle_updates_per_s": 0.1718279097026206,
+          "capture_ms": 1.0129869988304563,
+          "speedup_vs_eager": 1.0122323258021104
+        },
+        "50": {
+          "median_ms_per_step": 0.5813119239901425,
+          "min_ms_per_step": 0.5802417599916225,
+          "billion_particle_updates_per_s": 0.1720246839486742,
+          "capture_ms": 3.8165000005392358,
+          "speedup_vs_eager": 1.0133915161401965
+        }
+      }
+    },
+    {
+      "n_particles": 1000000,
+      "warmup_steps": 50,
+      "bench_steps": 200,
+      "persistent_vram_mb": 33.862656,
+      "eager": {
+        "median_ms_per_step": 1.1464129849991878,
+        "min_ms_per_step": 1.1445180299779167,
+        "billion_particle_updates_per_s": 0.8722860025880712
+      },
+      "graph": {
+        "1": {
+          "median_ms_per_step": 1.1170546249923063,
+          "min_ms_per_step": 1.1107796099895495,
+          "billion_particle_updates_per_s": 0.8952113689219875,
+          "capture_ms": 0.24050100182648748,
+          "speedup_vs_eager": 1.0262819376510648
+        },
+        "5": {
+          "median_ms_per_step": 1.1109776650118874,
+          "min_ms_per_step": 1.110889004994533,
+          "billion_particle_updates_per_s": 0.9001081043238613,
+          "capture_ms": 0.7023630023468286,
+          "speedup_vs_eager": 1.0318956186998782
+        },
+        "10": {
+          "median_ms_per_step": 1.1111999999775435,
+          "min_ms_per_step": 1.1110224900039611,
+          "billion_particle_updates_per_s": 0.899928005777726,
+          "capture_ms": 1.146483002230525,
+          "speedup_vs_eager": 1.0316891513880093
+        },
+        "50": {
+          "median_ms_per_step": 1.1111881299802917,
+          "min_ms_per_step": 1.111072769999737,
+          "billion_particle_updates_per_s": 0.8999376190400237,
+          "capture_ms": 4.343519001849927,
+          "speedup_vs_eager": 1.0317001721567354
+        }
+      }
+    },
+    {
+      "n_particles": 10000000,
+      "warmup_steps": 50,
+      "bench_steps": 100,
+      "persistent_vram_mb": 177.862656,
+      "eager": {
+        "median_ms_per_step": 7.007715250001638,
+        "min_ms_per_step": 6.963091989964596,
+        "billion_particle_updates_per_s": 1.4269986212692736
+      },
+      "graph": {
+        "1": {
+          "median_ms_per_step": 7.2642178700334625,
+          "min_ms_per_step": 7.209033610051847,
+          "billion_particle_updates_per_s": 1.3766106935272766,
+          "capture_ms": 0.3342120035085827,
+          "speedup_vs_eager": 0.9646895750346427
+        },
+        "5": {
+          "median_ms_per_step": 7.417561330003082,
+          "min_ms_per_step": 7.144064480016823,
+          "billion_particle_updates_per_s": 1.34815198083382,
+          "capture_ms": 0.6255289990804158,
+          "speedup_vs_eager": 0.9447465195409077
+        },
+        "10": {
+          "median_ms_per_step": 7.283281689960859,
+          "min_ms_per_step": 7.223584050007048,
+          "billion_particle_updates_per_s": 1.3730074471489706,
+          "capture_ms": 1.079378002032172,
+          "speedup_vs_eager": 0.962164522575166
+        },
+        "50": {
+          "median_ms_per_step": 7.034493690007366,
+          "min_ms_per_step": 7.023707589978585,
+          "billion_particle_updates_per_s": 1.4215664183770884,
+          "capture_ms": 3.976061998400837,
+          "speedup_vs_eager": 0.9961932668951331
+        }
+      }
+    }
+  ]
+}
