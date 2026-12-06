@@ -1,4 +1,4 @@
-"""Phase 1 Exit Gate: 100-step CPU/GPU parity, CUDA Graph parity, and zero-allocation check."""
+"""100-step CPU/GPU parity, CUDA Graph parity, and zero-allocation check."""
 
 from __future__ import annotations
 

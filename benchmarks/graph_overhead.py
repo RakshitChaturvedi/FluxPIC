@@ -160,7 +160,7 @@ def main() -> None:
     parser.add_argument("--reps", type=int, default=3, help="Timed repetitions per point.")
     parser.add_argument("--quick", action="store_true", help="Cap sweep at N_p = 1e6.")
     parser.add_argument(
-        "--out-dir", type=Path, default=Path("docs/phase3"), help="Output directory."
+        "--out-dir", type=Path, default=Path("docs/graph_overhead"), help="Output directory."
     )
     # single-run mode for clean nsys timeline capture
     parser.add_argument("--single-np", type=int, default=None, help="Run a single N_p for nsys.")

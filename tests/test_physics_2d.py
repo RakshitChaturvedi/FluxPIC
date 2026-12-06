@@ -1,4 +1,4 @@
-"""Automated 2D2V physics validation suite (Phase 2)."""
+"""Automated 2D2V physics validation suite """
 
 from __future__ import annotations
 

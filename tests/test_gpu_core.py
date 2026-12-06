@@ -1,4 +1,4 @@
-"""Week 2 GPU core tests: DLPack buffers, spectral Poisson parity, and CUDA Graph capture."""
+"""DLPack buffers, spectral Poisson parity, and CUDA Graph capture."""
 
 from __future__ import annotations
 
